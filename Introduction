@@ -1,0 +1,2 @@
+In this project, we will create an ETL (Extract, Transform, and Load) pipeline using the Audio Streaming API on Azure Databricks.
+The pipeline will retrieve data from the Audio Streaming API, transform it into the desired format, and load it into an Azure data store.
